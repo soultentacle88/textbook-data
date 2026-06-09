@@ -1,0 +1,55 @@
+{
+  "id": "yuwen-bubian",
+  "name": "语文·部编版",
+  "version": "2024",
+  "grades": [
+    {
+      "grade": 1,
+      "label": "一年级",
+      "semesters": [
+        "上册",
+        "下册"
+      ]
+    },
+    {
+      "grade": 2,
+      "label": "二年级",
+      "semesters": [
+        "上册",
+        "下册"
+      ]
+    },
+    {
+      "grade": 3,
+      "label": "三年级",
+      "semesters": [
+        "上册",
+        "下册"
+      ]
+    },
+    {
+      "grade": 4,
+      "label": "四年级",
+      "semesters": [
+        "上册",
+        "下册"
+      ]
+    },
+    {
+      "grade": 5,
+      "label": "五年级",
+      "semesters": [
+        "上册",
+        "下册"
+      ]
+    },
+    {
+      "grade": 6,
+      "label": "六年级",
+      "semesters": [
+        "上册",
+        "下册"
+      ]
+    }
+  ]
+}

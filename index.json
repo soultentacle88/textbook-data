@@ -1,0 +1,22 @@
+{
+  "types": [
+    {
+      "id": "yuwen-bubian",
+      "name": "语文·部编版",
+      "displayName": "语文（部编版）",
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "semesters": [
+        "上册",
+        "下册"
+      ],
+      "description": "教育部编版小学语文教材课内词语表"
+    }
+  ]
+}
